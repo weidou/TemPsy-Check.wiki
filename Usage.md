@@ -57,10 +57,6 @@ Please follow the steps below to set up the environment for the trace checker.
 
   ![screenshot15](https://raw.githubusercontent.com/wiki/weidou/OCLR-Check/screenshots/15.png)
 
-  You may get errors if you open "oclr.ocl" with the __CompletOCL Editor__. The OCL code is correct; however, the editor cannot identify the models elements in the code. (If you uncomment the three lines at the top of the file, errors will disappear. However, keep these three lines commented, otherwise the checker programs will not work).
-
-  ![screenshot16](https://raw.githubusercontent.com/wiki/weidou/OCLR-Check/screenshots/16.png)
-
 8. Create a new folder named "instances" in the project and copy the properties you'd like to test under the folder "/evaluation/properties/OCLR-XMI-instances"  and the corresponding traces under the folder "/evaluation/traces/XMI/" (You need to unzip the files to get traces).
 
   ![screenshot17](https://raw.githubusercontent.com/wiki/weidou/OCLR-Check/screenshots/17.png)
