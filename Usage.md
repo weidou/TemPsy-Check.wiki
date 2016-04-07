@@ -53,16 +53,16 @@ Please follow the steps below to set up the environment for the trace checker.
 
   ![screenshot14](https://raw.githubusercontent.com/wiki/weidou/OCLR-Check/screenshots/14.png)
 
-7. Create a new folder named "lib" in the project and copy the file "/checker/oclr2ocl/oclr.ocl" (in this repository) to the new folder "lib".
+7. Create a new folder named "lib" in the project. Copy the file "/checker/tempsy.ocl" (in this repository) to the folder and rename *tempsy.ocl* to *tempsy-check.ocl*. Download the jar files of [Super CVS](https://github.com/weidou/TemPsy-Check/releases/tag/v1.4-jars) to the folder, and add them to the *Libraries* of *Java Build Path* in Eclipse.
 
   ![screenshot15](https://raw.githubusercontent.com/wiki/weidou/OCLR-Check/screenshots/15.png)
 
-8. Create a new folder named "instances" in the project and copy the properties you'd like to test under the folder "/evaluation/properties/OCLR-XMI-instances"  and the corresponding traces under the folder "/evaluation/traces/XMI/" (You need to unzip the files to get traces).
+8. Create a new folder named "instances" in the project and copy the properties you'd like to test under the folder "/evaluation/properties/OCLR-XMI-instances"  and the corresponding traces from this [link](https://github.com/weidou/TemPsy-Check/releases/tag/v1.4-csv) (You need to unzip the files to get traces).
 
   ![screenshot17](https://raw.githubusercontent.com/wiki/weidou/OCLR-Check/screenshots/17.png)
 
-9. The project will look like this (The error of the project is from the OCL file. Please ignore it):
+9. The project will look like this:
 
   ![screenshot18](https://raw.githubusercontent.com/wiki/weidou/OCLR-Check/screenshots/18.png)
 
-10. Invoke the test methods in the *main* method of "OfflineCheck.java". The usage of the methods is explained in the code comments.
+10. Invoke the test methods in the *main* method of "Main.java". The usage of the methods is explained in the comments.
