@@ -53,11 +53,11 @@ Please follow the steps below to set up the environment for the trace checker.
 
   ![screenshot14](https://raw.githubusercontent.com/wiki/weidou/OCLR-Check/screenshots/14.png)
 
-7. Create a new folder named "lib" in the project. Copy the file "/checker/tempsy.ocl" (in this repository) to the folder and rename *tempsy.ocl* to *tempsy-check.ocl*. Download the jar files of [Super CVS](https://github.com/weidou/OCLR-Check/releases/tag/v1.4-jars) to the folder, and add them to the *Libraries* of *Java Build Path* in Eclipse.
+7. Create a new folder named "lib" in the project. Copy the file "/checker/tempsy.ocl" (in this repository) to the folder and rename *tempsy.ocl* to *tempsy-check.ocl*. Download the jar files of [Super CVS](https://github.com/weidou/TemPsy-Check/releases/tag/v1.4-jars) to the folder, and add them to the *Libraries* of *Java Build Path* in Eclipse.
 
   ![screenshot15](https://raw.githubusercontent.com/wiki/weidou/OCLR-Check/screenshots/15.png)
 
-8. Create a new folder named "instances" in the project and copy the properties you'd like to test under the folder "/evaluation/properties/OCLR-XMI-instances"  and the corresponding traces from this [link](https://github.com/weidou/OCLR-Check/releases/tag/v1.4-csv) (You need to unzip the files to get traces).
+8. Create a new folder named "instances" in the project and copy the properties you'd like to test under the folder "/evaluation/properties/TemPsy-XMI-instances"  and the corresponding traces from this [link](https://github.com/weidou/TemPsy-Check/releases/tag/v1.4-csv) (You need to unzip the files to get traces).
 
   ![screenshot17](https://raw.githubusercontent.com/wiki/weidou/OCLR-Check/screenshots/17.png)
 
