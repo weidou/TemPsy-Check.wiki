@@ -3,9 +3,11 @@ Please follow the steps below to set up the environment for the trace checker.
 1. Create a new Java Project named "lu.svv.offline" and click __Finish__ (Please use this name, otherwise, you have to modify the code).
 
   ![screenshot1](https://raw.githubusercontent.com/wiki/weidou/OCLR-Check/screenshots/1.png)
+
 2. Copy the folder "/checker/models/" (in this repository) to the Java project.
 
   ![screenshot2](https://raw.githubusercontent.com/wiki/weidou/OCLR-Check/screenshots/2.png)
+
 3. Choose the file "check.ecore" in Eclipse and then create an __EMF Generator Model__ named "check.genmodel" by following the steps below.
 
   ![screenshot3](https://raw.githubusercontent.com/wiki/weidou/OCLR-Check/screenshots/3.png)
