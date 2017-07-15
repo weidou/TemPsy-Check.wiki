@@ -49,7 +49,7 @@ Please follow the steps below to set up the environment for the trace checker.
 
   Note: Some generated interfaces and names may need be tuned by refactoring the names, i.e., ```TempsyFactory``` to ```TemPsyFactory```, ```TempsyFactoryImpl``` to ```TemPsyFactoryImpl```, ```TempsyPackage``` to ```TemPsyPackage```, and ```TempsyPackageImpl``` to ```TemPsyPackageImpl```.
 
-6. Once generating the model code, copy the two files under "/checker/main/" (in this repository) to the Eclipse package "/src/lu.svv.offline.check/".
+6. Once generating the model code, copy the Java files under "/checker/main/" (in this repository) to the Eclipse package "/src/lu.svv.offline/".
 
   ![screenshot13](https://raw.githubusercontent.com/wiki/weidou/OCLR-Check/screenshots/13.png)
 
